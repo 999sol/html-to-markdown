@@ -20,6 +20,9 @@ Converts HTML to [Markdown](http://daringfireball.net/projects/markdown/syntax).
     </tr>
 </table>
 
+## Documentation
+Fully navigable documentation available on [GitHub Pages](http://baynezy.github.io/Html2Markdown/)
+
 ## Support
 
 This project will currently convert the following HTML tags:-
